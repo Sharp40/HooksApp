@@ -14,12 +14,12 @@ Para más información sobre la instalación visita (https://v3.tailwindcss.com/
 [2] **Configurar ruta de plantillas**
   
 Agregar las rutas a todos los archivos de plantilla en el archivo **tailwind.config.js** archivo.
-```diff
+```js
   /** @type {import('tailwindcss').Config} */
   export default {
     content: [
-+      "./index.html",
-+      "./src/**/*.{js,ts,jsx,tsx}",
+      "./index.html",
+      "./src/**/*.{js,ts,jsx,tsx}",
     ],
     theme: {
       extend: {},
