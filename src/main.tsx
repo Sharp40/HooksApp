@@ -1,10 +1,12 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import { FocusScreen } from './04-useRef/FocusScreen'
+import { ScrambleWords } from './05-useReducer/ScrambleWords'
+// import { TasksApp } from './05-useReducer/TasksApp'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <FocusScreen />
+    {/* <TasksApp /> */}
+    <ScrambleWords />
   </StrictMode>,
 )
