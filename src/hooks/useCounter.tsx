@@ -1,7 +1,7 @@
 import { useState } from "react";
 
-export const useCounter = () => {
-  const [counter, setCounter] = useState<number>(1);
+export const useCounter = (amount: number = 0) => {
+  const [counter, setCounter] = useState<number>(amount);
 
   const increment = () => {
     setCounter(counter + 1);

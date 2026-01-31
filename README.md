@@ -161,3 +161,13 @@ Instalación
 ```bash
   npm install --save canvas-confetti
 ```
+
+
+## Sonner
+Para mostrar mensajes
+```bash
+npm install sonner
+```
+
+## React Router
+npm i react-router
